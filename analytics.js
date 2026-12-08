@@ -1,6 +1,7 @@
 /* Production collection is opt-in by hostname; load before all application code. */
 (function () {
   'use strict';
+  if (window.npfMigrationNavigation) return;
   const url = new URL(window.location.href);
   const preference = url.searchParams.get('analytics');
   let optedOut = preference === 'off';

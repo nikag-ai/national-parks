@@ -2155,15 +2155,15 @@
     "minDays": 2,
     "thumbnail": "assets/images/parks/grand-canyon.jpg",
     "npsCode": "grca",
-    "reviewedAt": "2026-09-23",
+    "reviewedAt": "2026-12-07",
     "activities": [
       "South Rim viewpoints",
       "Desert View",
       "Ranger programs",
       "Stargazing"
     ],
-    "description": "The South Rim offers viewpoints, a historic village, shuttle routes, and access to hiking. North Rim facilities and access must be checked separately.",
-    "planningNote": "Do not treat the rims as interchangeable stops. Check current roads, services, weather, and hiking guidance for the specific rim and trail you plan to visit.",
+    "description": "Plan a first Grand Canyon visit around the South Rim viewpoints, historic village, shuttle network, and rim walks. Compare the South and North Rims before choosing where to stay.",
+    "planningNote": "For a first trip, our suggested two-day South Rim plan is one day around Mather Point, the village and rim viewpoints, then a second day for Desert View Drive or Hermit Road. NPS provides free South Rim shuttles; check which routes are operating. The South Rim is generally open year-round, while North Rim access is seasonal. Check current closures and road conditions for your dates. Do not assume the two rims are interchangeable stops.",
     "nightSkyListed": true,
     "suggestionBasis": "Editorial shortlist for a general outdoor visit. Months are not an NPS ranking, forecast, or guarantee of access. Trip length excludes travel and depends on activities.",
     "sources": [
@@ -2203,7 +2203,8 @@
       "headline": "Vast canyon panoramas from the rim",
       "reason": "Spring and fall are our picks for the South Rim; the inner canyon can be much hotter."
     },
-    "nightSkyReviewedAt": "2026-09-23"
+    "nightSkyReviewedAt": "2026-09-23",
+    "permitNote": "An entrance pass is required. Overnight backcountry travel has separate permit rules; use the NPS permit and hiking information before planning a descent."
   },
   "arches": {
     "id": "arches",
@@ -2747,15 +2748,15 @@
     "minDays": 2,
     "thumbnail": "assets/images/parks/joshua-tree.jpg",
     "npsCode": "jotr",
-    "reviewedAt": "2026-09-22",
+    "reviewedAt": "2026-12-07",
     "activities": [
       "Nature walks",
       "Night-sky viewing",
       "Rock formations",
       "Stargazing"
     ],
-    "description": "Explore desert landscapes, rock formations, and destinations such as Skull Rock, Keys View, and Cottonwood Spring.",
-    "planningNote": "Summer is extremely hot, and winter can be cold. There are no grocery stores, restaurants, or lodging inside the park; busy-season weekends and holidays can be congested.",
+    "description": "Plan a Joshua Tree National Park trip around desert scenery, rock formations, signature Joshua trees, and stops such as Skull Rock, Keys View, and Cottonwood Spring.",
+    "planningNote": "For a first visit, our suggested two-day trip is one day for the central rock formations and viewpoints, and a second day for a quieter area such as Cottonwood Spring or Black Rock. Choose the entrance based on your route using the NPS map. Bring food, water and supplies before entering; the park interior lacks drinking water and has limited mobile reception. Weekends, holidays and spring break can be crowded. Check the NPS conditions page before driving or hiking.",
     "nightSkyListed": true,
     "suggestionBasis": "Editorial shortlist for a general outdoor visit. Months are not an NPS ranking, forecast, or guarantee of access. Trip length excludes travel and depends on activities.",
     "sources": [

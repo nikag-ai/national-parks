@@ -93,3 +93,23 @@ automatically transfer. Before a redirect rollout:
 
 A canonical tag is not a user redirect. Do not claim legacy visitors are lost
 users or redirect traffic is growth.
+
+### Phase 1: user-confirmed host consolidation
+
+The legacy GitHub Pages app now offers a route-preserving invitation to the
+canonical site rather than forcing a redirect. Visitors may stay on the old
+site. A visitor choosing to copy collections transfers only validated park
+names in a temporary URL fragment (never the query string); the destination
+removes that fragment before the analytics and app scripts execute and prompts
+for confirmation. Existing destination collections are unioned, originals are
+never deleted, and storage failure is reported without pretending success.
+The original route, query parameters and fragment are preserved. Migration
+arrival pages do not initialize analytics; ordinary useful planning actions
+continue to use the existing once-per-session GA4 key event on later pages.
+
+The methodology page and sitemap identify the extensionless canonical /about
+that Cloudflare actually serves. The source remains available as a rollback
+route. Forced redirects or a host retirement should wait until we have
+verified both deployments, collection-copy behavior, and measured host
+migration over at least one complete reporting window. Do not erase old
+preferences or claim the banner itself guarantees SEO growth.

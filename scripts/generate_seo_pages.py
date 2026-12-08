@@ -50,7 +50,7 @@ def generate_pages():
         content+=f'<p>{escape(p["weatherNote"])}</p>'
         content+=f'<p>Planning notes checked {p["reviewedAt"]}. Conditions and rules can change.</p><ul>{sources}</ul>'
         page(id,f'{p["name"]} planning guide',p['description'],content)
-    urls=['/','/about.html']+['/'+m.lower() for m in MONTHS]+['/'+quote(id) for id in parks]
+    urls=['/','/about']+['/'+m.lower() for m in MONTHS]+['/'+quote(id) for id in parks]
     (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{ORIGIN}{u}</loc></url>\n' for u in urls)+'</urlset>\n')
     print(f'Generated {len(parks)} park pages and {len(MONTHS)} month pages.')
 

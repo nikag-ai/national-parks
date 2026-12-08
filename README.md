@@ -8,7 +8,7 @@ An independent guide to 63 US national parks, with editorial month suggestions, 
 
 `data/park-guidance.json` is the shared source of truth for the root application and the React prototype in `v2/`. Each park has a description, activities, planning cautions, qualitative climate notes, source links, review date, and photo credit. Months, suggested days and recommendation stars are editorial choices, not official ratings or predictions. The root guide ranks by 60% seasonal fit and 40% park experience; see the public methodology for the scale. The React prototype shares content and photographs but retains its separate presentation.
 
-The September 22, 2026 audit withdrew unsupported Reddit quotations, sentiment percentages, unsupported popularity/accessibility scores, monthly weather/crowd numbers, and travel-time/flight-stop estimates. Read [the audit](docs/CONTENT-AUDIT.md) and [the public methodology](https://nationalparkfinder.info/about.html) for scope and limitations.
+The September 22, 2026 audit withdrew unsupported Reddit quotations, sentiment percentages, unsupported popularity/accessibility scores, monthly weather/crowd numbers, and travel-time/flight-stop estimates. Read [the audit](docs/CONTENT-AUDIT.md) and [the public methodology](https://nationalparkfinder.info/about) for scope and limitations.
 
 ## Development
 

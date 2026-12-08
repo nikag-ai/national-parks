@@ -68,7 +68,7 @@ test('every generated entry point uses the gated loader with no inline vendor by
   const months='january february march april may june july august september october november december'.split(' ');
   for (const slug of ['index',...months,...Object.keys(parks)]) {
     const html=readFileSync(new URL('../'+slug+'.html',import.meta.url),'utf8');
-    assert.equal((html.match(/src="analytics.js\?v=1.0.0"/g)||[]).length,1,slug);
+    assert.equal((html.match(/src="analytics.js\?v=1.0.1"/g)||[]).length,1,slug);
     assert.doesNotMatch(html,/googletagmanager\.com|posthog\.init|gtag\('config'/,slug);
   }
 });
